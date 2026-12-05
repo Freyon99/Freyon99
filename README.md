@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</div>
 
-<!--
-**Freyon99/Freyon99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Tentang Saya
+- 💻 Fokus pada pengembangan web modern, otomasi, dan integrasi AI.
+- 🌱 Saat ini sedang mengembangkan proyek berbasis **Next.js**, **Node.js**, dan **AI Agent**.
+- 🐧 Pengguna **Linux (Ubuntu)** untuk lingkungan pengembangan harian.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Tools
+<p align="left">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+---
+
+### 📊 Statistik GitHub
+<div align="center">
+  <img height="165em" src="https://vercel.app" />
+  <img height="165em" src="https://vercel.app" />
+</div>
