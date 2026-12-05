@@ -150,9 +150,11 @@ Areas of interest and practical implementation:
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Freyon99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Freyon99&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![GitHub Stats](./profile/stats.svg)
+
+![Top Languages](./profile/top-langs.svg)
+
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Freyon99&theme=tokyonight&hide_border=true)
 
