@@ -3,10 +3,9 @@
 
 # FREYON99
 
-### Software Developer | QA Engineer | AI & Automation Explorer
+### Software Developer | QA Engineer | AI & Web3 Enthusiast
 
-Building reliable applications, exploring intelligent systems,
-and continuously improving software quality.
+Developing practical software solutions, ensuring application reliability, and exploring intelligent automation and decentralized technologies.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Freyon99-181717?style=for-the-badge&logo=github)](https://github.com/Freyon99)
 
