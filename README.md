@@ -18,21 +18,11 @@ Building web applications with Next.js, TypeScript, and PostgreSQL, from require
 
 ---
 
-## 01 / THE DEVELOPER
-
 I build full-stack web applications, API-backed tools, and dashboards, with testing as part of the build. The projects below are the work itself: live apps, repositories, and experiments.
-
-| FOCUS | INTEREST |
-|:---|:---|
-| `01` Full-Stack Development | Next.js and TypeScript applications with PostgreSQL |
-| `02` Quality Assurance | Unit testing, end-to-end testing, and API security checks |
-| `03` AI Projects | AI chat interfaces and Gemini API integration |
-| `04` Web3 Projects | Solana tooling and smart contract experiments |
-| `05` Developer Tooling | Linux, Git, and GitHub Actions |
 
 ---
 
-## 02 / TECHNOLOGY STACK
+## 01 / TECHNOLOGY STACK
 
 <details open>
 <summary><b>LANGUAGES & FRAMEWORKS</b></summary>
@@ -73,7 +63,7 @@ I build full-stack web applications, API-backed tools, and dashboards, with test
 
 ---
 
-## 03 / SELECTED ENGINEERING WORK
+## 02 / SELECTED ENGINEERING WORK
 
 <sub>PROJECTS · APPLICATIONS · EXPERIMENTS</sub>
 
@@ -142,7 +132,7 @@ Currently in validation. The repository is still private, so there is no public 
 
 ---
 
-## 04 / ADDITIONAL PROJECTS
+## 03 / ADDITIONAL PROJECTS
 
 | PROJECT | AREA | TYPE |
 |:---|:---|:---|
@@ -152,7 +142,7 @@ Currently in validation. The repository is still private, so there is no public 
 
 ---
 
-## 05 / QUALITY ENGINEERING
+## 04 / QUALITY ENGINEERING
 
 Testing and security practices used across the projects above:
 
@@ -164,7 +154,7 @@ Testing and security practices used across the projects above:
 
 ---
 
-## 06 / GITHUB ANALYTICS
+## 05 / GITHUB ANALYTICS
 
 <div align="center">
 
@@ -179,7 +169,7 @@ Testing and security practices used across the projects above:
 
 ---
 
-## 07 / CONTACT
+## 06 / CONTACT
 
 [LinkedIn](https://www.linkedin.com/in/mfarhan-am) · [GitHub](https://github.com/Freyon99)
 
