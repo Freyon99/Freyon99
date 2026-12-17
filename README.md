@@ -11,6 +11,7 @@ Building web applications with Next.js, TypeScript, and PostgreSQL, from require
 
 [![GitHub](https://img.shields.io/badge/GITHUB-Freyon99-181717?style=flat-square&logo=github)](https://github.com/Freyon99)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mfarhan--am-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mfarhan-am)
+[![Profile Views](https://komarev.com/ghpvc/?username=Freyon99&color=8B7CFF&style=flat-square&label=PROFILE+VIEWS)](https://github.com/Freyon99)
 
 </div>
 
